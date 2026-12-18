@@ -8,6 +8,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/mrfifa/',
     plugins: [
       react(),
       tailwindcss(),
